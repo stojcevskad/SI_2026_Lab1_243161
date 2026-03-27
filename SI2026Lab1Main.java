@@ -66,7 +66,8 @@ class Library {
             if (book.getTitle().equalsIgnoreCase(title)) {
                 if (!book.isBorrowed()) {
                     book.setBorrowed(true);
-System.out.println("Book checked out");
+                  System.out.println("Borrowed successfully");
+
                 } else {
                     System.out.println("Book is already borrowed.");
                 }
@@ -128,7 +129,8 @@ public class SI2026Lab1Main {
         library.addBook(new Book("1984", "George Orwell", "Dystopian"));
 
         System.out.println("Library initialized.");
-	System.out.println(library.searchBook("Some title")); 
-	library.printByGenre("Fantasy"); 
-  }
+	System.out.println(library.searchBook("Some title"));
+library.printByGenre("Fantasy");
+library.borrowBook("Some title"); 
+}
 }
