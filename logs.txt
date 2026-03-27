@@ -1,0 +1,16 @@
+*   33d1aad Merge branch 'feature-borrow-book'
+|\  
+| *   613bd47 Merge branch 'master' into feature-borrow-book
+| |\  
+| * | 78f7b65 Implement borrow book
+* | |   b3e3643 Merge branch 'feature-genre-report'
+|\ \ \  
+| |_|/  
+|/| |   
+| * | 295706a Implement genre report
+| |/  
+* / effbb45 Update borrow message on master
+|/  
+* ac39ec1 Implement book search
+* eed01af Add starter code
+* 646e0c9 Initial commit

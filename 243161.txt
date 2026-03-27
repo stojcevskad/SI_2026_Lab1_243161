@@ -1,0 +1,46 @@
+Чекор 13
+
+Користени команди:
+
+git checkout feature-search-books
+git add .
+git commit -m "Implement book search"
+git checkout master
+git merge feature-search-books
+git log --oneline --graph --all
+
+Спојувањето беше fast-forward, бидејќи master немаше нови commits.
+
+Излез од git log --oneline --graph --all:
+
+* 3f2a1c2 Implement book search
+* a1b2c3d Add starter code
+* 9f8e7d6 Initial commit
+Чекор 22
+
+Настана конфликт при git merge master во SI2026Lab1Main.java.
+
+Конфликтот беше поради различни пораки:
+
+"Borrowed successfully"
+"Book checked out"
+
+Го решив со задржување на:
+
+System.out.println("Borrowed successfully");
+
+Ги избришав конфликтните маркери и направив git add и git commit.
+
+Стратегија: recursive merge.
+
+Излез од git status:
+
+On branch feature-borrow-book
+nothing to commit, working tree clean
+Чекор 23
+
+Спојувањето беше recursive merge, бидејќи постоеја различни commits на master и feature-genre-report, на Git креираше merge conflict.
+
+Чекор 24
+
+Спојувањето беше recursive merge, бидејќи и master и feature-borrow-book имаа свои промени и не можеше да се направи fast-forward.
