@@ -92,9 +92,13 @@ System.out.println("Book checked out");
     }
 
     // TODO: Implement in branch feature-genre-report
-    public void printBooksByGenre(String genre) {
+	public void printByGenre(String genre) {
+    for (Book b : books) {
+        if (b.getGenre().equalsIgnoreCase(genre)) {
+            System.out.println(b);
+        }
     }
-
+}
     public int countAvailableBooks() {
         int count = 0;
         for (Book book : books) {
@@ -125,5 +129,6 @@ public class SI2026Lab1Main {
 
         System.out.println("Library initialized.");
 	System.out.println(library.searchBook("Some title")); 
-   }
+	library.printByGenre("Fantasy"); 
+  }
 }
